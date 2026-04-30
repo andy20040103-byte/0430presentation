@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沈默的收縮 | 支氣管痙攣與 EtCO2 監測</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Outfit:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="scrolly-container">
+        <!-- Sticky Visual Layer -->
+        <div class="sticky-visual">
+            <div id="visual-hero" class="visual-content hero-bg active"></div>
+            <div id="visual-monitor" class="visual-content">
+                <div class="waveform-container">
+                    <svg id="etco2-graph" viewBox="0 0 800 200">
+                        <path id="waveform-path" d="M 0 150 L 50 150 L 60 50 L 150 50 L 160 150 L 250 150" fill="none" stroke="#00d4ff" stroke-width="4"/>
+                    </svg>
+                    <div class="physiology-stats">
+                        <div class="stat-box">
+                            <div class="stat-label">SpO2</div>
+                            <div id="spo2-val">98</div>
+                            <span class="unit">%</span>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-label">EtCO2</div>
+                            <div id="etco2-val">35</div>
+                            <span class="unit">mmHg</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="visual-anatomy" class="visual-content anatomy-bg"></div>
+        </div>
+
+        <!-- Scrolling Text Layer -->
+        <div class="scrolling-text">
+            <section class="step" data-step="0">
+                <div class="step-content">
+                    <h1>沈默的收縮</h1>
+                    <p>手術正在進行中。突然，病人的皮膚出現紅疹。這不僅僅是皮膚問題，一場風暴正在氣道中醞釀。</p>
+                </div>
+            </section>
+            
+            <section class="step" data-step="1">
+                <div class="step-content">
+                    <h2>監視器的警訊</h2>
+                    <p>注意 EtCO2 的波形。原本方正的波形逐漸變形，上升斜率變緩，呈現典型的「鯊魚鰭」狀。這是支氣管痙攣的證據。</p>
+                </div>
+            </section>
+
+            <section class="step" data-step="2">
+                <div class="step-content">
+                    <h2 class="critical">氧氣供應受阻</h2>
+                    <p>隨著支氣管持續收縮，血氧 (SpO2) 開始一路從 90 幾掉到 82%。麻醉醫師迅速拿起聽診器，耳邊傳來陣陣喘鳴聲 (Wheezing)。</p>
+                </div>
+            </section>
+
+            <section class="step" data-step="3">
+                <div class="step-content">
+                    <h2>立即干預</h2>
+                    <p>醫師判斷為 Bronchospasm。立即加深麻醉，給予支氣管擴張藥物（如 Albuterol 或加深揮發性麻醉劑）。危機正在解除。</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Quiz Section -->
+    <section class="quiz-section" id="quiz">
+        <div class="quiz-header">
+            <h2>知識點複習 (國考題精選)</h2>
+            <p>請回答下列問題以測試您的臨床判斷力</p>
+        </div>
+        <div id="quiz-container">
+            <!-- Questions will be injected by JS -->
+        </div>
+        <div style="text-align: center; margin-top: 3rem;">
+            <button class="submit-btn" id="submit-quiz">提交答案並查看詳解</button>
+        </div>
+    </section>
+
+    <footer style="padding: 2rem; text-align: center; color: #555; font-size: 0.9rem;">
+        &copy; 2026 醫療敘事教學專案 - 支氣管痙攣專題
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
